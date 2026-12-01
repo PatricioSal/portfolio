@@ -1,85 +1,76 @@
-# Hi, I'm Patricio Salazar-Lopez 👋
+# Patricio Salazar-Lopez
 
-> **Software Engineer & Systems Developer | Computer Science at The University of Texas at Dallas**
+Software Engineer and Computer Science student at The University of Texas at Dallas.
 
 [![Live Portfolio](https://img.shields.io/badge/Website-patriciosal.github.io%2Fportfolio-blue?logo=googlechrome)](https://patriciosal.github.io/portfolio/)
 [![GitHub Profile](https://img.shields.io/badge/GitHub-PatricioSal-181717?logo=github)](https://github.com/PatricioSal)
 [![Email](https://img.shields.io/badge/Email-pato.sallopez14%40gmail.com-EA4335?logo=gmail)](mailto:pato.sallopez14@gmail.com)
-[![Status](https://img.shields.io/badge/Status-Available%20for%20Opportunities-success)](#-connect-with-me)
+[![Status](https://img.shields.io/badge/Status-Available%20for%20Opportunities-success)](#connect)
 
----
+## About
 
-## 🚀 About Me
+I study Computer Science at The University of Texas at Dallas and work on backend automation, relational databases, and web and mobile apps. My work covers both software and physical construction: automating ERP order ingestion for incoming purchase orders, and calculating CFM airflow and duct routing for new residential homes.
 
-I am a Software Engineer and Computer Science student at **The University of Texas at Dallas**, passionate about architecting reliable software systems, automated enterprise pipelines, and solving complex, real-world engineering challenges.
+Live portfolio: [patriciosal.github.io/portfolio](https://patriciosal.github.io/portfolio/)
 
-My engineering background is uniquely multidisciplinary. Rather than focusing strictly on theoretical code, I thrive where software precision meets practical execution — from automating end-to-end ERP order ingestion workflows handling incoming purchase orders, to calculating CFM fluid air dynamics and designing duct routing layouts for new residential homes.
+## Experience and projects
 
-### 🌐 [Explore My Live Portfolio →](https://patriciosal.github.io/portfolio/)
+### 1. Sapi Technologies LLC (Software Engineering Intern)
 
----
+Built **SAPI_WATCHER**, a multi-service order processing pipeline that captures customer orders from chat channels and sends verified records into production enterprise databases.
 
-## 💼 What I've Worked On
+- Built a Node.js listener and Python Flask backend that receives WhatsApp orders and extracts line items from attached PDF purchase invoices with PyMuPDF.
+- Wrote fuzzy NLP matching to map informal customer messages to master inventory catalogs.
+- Built a CustomTkinter desktop admin app with QR code sign-in, live streaming logs, and operator review modals.
+- Set up ODBC sync to remote Microsoft SQL Server ERP databases to push verified orders and sync tiered client pricing tables in real time.
 
-### 1. Enterprise Automation & Backend Pipelines — Sapi Technologies LLC
-* **Role**: Software Engineering Intern
-* **What I Engineered**:
-  * Architected **SAPI_WATCHER**, a multi-service order processing pipeline that automatically captures customer orders from communication channels and routes them straight into production enterprise systems.
-  * Built a Node.js listener and Python Flask backend that ingests incoming WhatsApp orders and parses attached PDF purchase invoices using PyMuPDF.
-  * Implemented fuzzy NLP matching algorithms to map messy, conversational customer text to master enterprise inventory catalogs.
-  * Developed a desktop administration dashboard in CustomTkinter featuring QR-code auth, live streaming logs, and human-in-the-loop verification modals.
-  * Configured ODBC synchronization to remote Microsoft SQL Server ERP databases, pushing verified orders and syncing tiered client pricing tables in real time.
+### 2. New Results Heating & Cooling (HVAC Systems & Air Duct Designer)
 
-### 2. Mechanical Airflow & HVAC Duct Design — New Results Heating & Cooling
-* **Role**: HVAC Systems & Air Duct Designer
-* **What I Engineered**:
-  * Designed complete supply and return air distribution systems for newly built custom homes across Central Texas.
-  * Performed room-by-room heating/cooling CFM airflow calculations and external static pressure (ESP) balancing following ACCA Manual D and Manual J engineering standards.
-  * Interpreted complex architectural blueprints and structural framing plans to route trunk-and-branch duct layouts that avoid load-bearing beams, joists, and plumbing runs.
-  * Collaborated directly with architects, general contractors, and on-site tradesmen to ensure precise physical tolerances and high energy efficiency ratings.
+Designed supply and return air distribution systems for newly built custom homes across Central Texas.
 
-### 3. ATX Teens Need Jobs — Youth Employment Portal
-* **Stack**: Vanilla JS, HTML5, CSS3, Supabase (PostgreSQL), Vercel
-* **Repository**: [PatricioSal/ATX-Teens-Need-Jobs](https://github.com/PatricioSal/ATX-Teens-Need-Jobs)
-* An admin-curated community job directory designed to help high school and teenage job seekers (ages 14–19) in the Greater Austin area find vetted, flexible employment opportunities. Features an interactive filterable job board, direct career application links, and an authenticated administrative dashboard for manual job creation and logo uploads.
+- Ran room-by-room heating and cooling CFM airflow calculations and external static pressure (ESP) balancing using ACCA Manual D and Manual J standards.
+- Read architectural blueprints and structural framing plans to route trunk-and-branch duct layouts around load-bearing beams, joists, and plumbing runs.
+- Worked with architects, general contractors, and install crews on physical tolerances and energy efficiency requirements.
 
-### 4. EVO App — Mobile User Synchronization & 2FA Platform
-* **Stack**: React Native 0.81, Expo SDK 54, React 19, Node.js HTTP Microservice
-* **Repository**: [PatricioSal/EVO_App](https://github.com/PatricioSal/EVO_App)
-* A cross-platform mobile collaboration application engineered for UT Dallas CS1200. Features real-time team presence tracking, member registry syncing, native camera/video capture, and a multi-step 2FA security verification flow.
+### 3. ATX Teens Need Jobs
 
----
+- Stack: Vanilla JS, HTML5, CSS3, Supabase (PostgreSQL), Vercel
+- Repository: [PatricioSal/ATX-Teens-Need-Jobs](https://github.com/PatricioSal/ATX-Teens-Need-Jobs)
 
-## 🛠️ Technical Skills
+An admin-curated job directory for high school and teen job seekers (ages 14-19) in the Greater Austin area. It has a filterable job board, direct links to employer application sites, and an authenticated admin dashboard for manual job postings and logo uploads.
 
-* **Languages**: Python, JavaScript (ES6+), C++, SQL, HTML5, CSS3
-* **Frameworks & Libraries**: React, React Native, Expo, Flask, Node.js, CustomTkinter, Express
-* **Databases & Storage**: PostgreSQL, Microsoft SQL Server, Supabase, ODBC Connectors
-* **Automation & Tools**: Git/GitHub, REST APIs, PyMuPDF, Pandas, Vercel, Postman, Linux/Bash
-* **Domain & Physical Engineering**: HVAC Airflow Design, ACCA Manual D & J, CFM Calculations, Static Pressure Balancing, Blueprint Analysis
+### 4. EVO App
 
----
+- Stack: React Native 0.81, Expo SDK 54, React 19, Node.js HTTP Microservice
+- Repository: [PatricioSal/EVO_App](https://github.com/PatricioSal/EVO_App)
 
-## 🎨 About This Website
+A cross-platform mobile collaboration app built for UT Dallas CS1200. It includes real-time team presence tracking, member registry syncing, native camera and video capture, and a multi-step 2FA verification flow.
 
-I built this portfolio from the ground up without heavy runtime frameworks or bloated dependencies:
+## Technical skills
 
-* **Pure Web Technologies**: Crafted with semantic HTML5, modern CSS3, and modular ES6+ JavaScript for instant load times and 60fps animations.
-* **Curated Design System**: Dynamic dark and light modes with HSL tokens, glassmorphic UI elements, glowing ambient lights, and persistent theme detection.
-* **Responsive Architecture**: Fluid layouts optimized for mobile phones, tablets, and desktop displays.
-* **Interactive Deep Dives**: Custom JavaScript modal system that allows visitors to inspect architecture diagrams and engineering specs for each project.
+- Languages: Python, JavaScript (ES6+), C++, SQL, HTML5, CSS3
+- Frameworks and libraries: React, React Native, Expo, Flask, Node.js, CustomTkinter, Express
+- Databases and storage: PostgreSQL, Microsoft SQL Server, Supabase, ODBC Connectors
+- Automation and tools: Git/GitHub, REST APIs, PyMuPDF, Pandas, Vercel, Postman, Linux/Bash
+- Domain and physical engineering: HVAC Airflow Design, ACCA Manual D & J, CFM Calculations, Static Pressure Balancing, Blueprint Analysis
 
----
+## About this website
 
-## 📬 Connect With Me
+This portfolio uses plain HTML5, CSS3, and ES6+ JavaScript, with no build tools or runtime frameworks.
 
-I'm always interested in discussing new software engineering roles, automated systems architecture, collaborative open-source projects, or technical engineering challenges:
+- Dark graphite and light drafting-paper themes built on a 4px spacing grid, Inter and JetBrains Mono typography, and 1px hairline borders.
+- Interactive specification panel in the hero showing the SAPI_WATCHER ingestion pipeline and an ACCA Manual D residential duct balance schematic.
+- Keyboard-navigable tabs, modals, and mobile drawer, plus `prefers-reduced-motion` support and no theme flash on reload.
+- Safe DOM-rendered project modals with system flows, database schemas, and outcomes for each project.
 
-* **Website**: [patriciosal.github.io/portfolio](https://patriciosal.github.io/portfolio/)
-* **GitHub**: [@PatricioSal](https://github.com/PatricioSal)
-* **Email**: [pato.sallopez14@gmail.com](mailto:pato.sallopez14@gmail.com)
-* **Location**: Dallas-Fort Worth / Austin, Texas
+## Connect
 
----
+I am open to software engineering internships and roles, backend and automation work, and collaborative projects.
+
+- Website: [patriciosal.github.io/portfolio](https://patriciosal.github.io/portfolio/)
+- GitHub: [@PatricioSal](https://github.com/PatricioSal)
+- LinkedIn: [patricio-salazar-lopez](https://www.linkedin.com/in/patricio-salazar-lopez/)
+- Email: [pato.sallopez14@gmail.com](mailto:pato.sallopez14@gmail.com)
+- Location: Dallas-Fort Worth / Austin, Texas
 
 © 2026 Patricio Salazar-Lopez. All rights reserved.
