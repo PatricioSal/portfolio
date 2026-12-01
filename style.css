@@ -51,28 +51,28 @@
 }
 
 [data-theme="light"] {
-  /* Light Drafting-Paper Ramp */
-  --bg: #f8f7f4;
-  --surface: #ffffff;
-  --surface-raised: #eeede8;
-  --border: rgba(20, 20, 20, 0.11);
-  --border-strong: rgba(20, 20, 20, 0.22);
+  /* Toned Drafting-Paper Ramp (low-glare matte stone & soft paper) */
+  --bg: #e7e5df;
+  --surface: #f1efe9;
+  --surface-raised: #dfddd5;
+  --border: rgba(20, 20, 20, 0.13);
+  --border-strong: rgba(20, 20, 20, 0.24);
   --inset-highlight: none;
 
-  --text-primary: #141414;
-  --text-secondary: #3f3f46;
-  --text-muted: #595962;
+  --text-primary: #171717;
+  --text-secondary: #38383d;
+  --text-muted: #525259;
 
-  --accent: #15803d;
-  --accent-soft: rgba(21, 128, 61, 0.09);
-  --error: #dc2626;
+  --accent: #146c36;
+  --accent-soft: rgba(20, 108, 54, 0.10);
+  --error: #c62828;
 
-  --btn-primary-bg: #141414;
-  --btn-primary-hover: #2c2c2c;
-  --btn-primary-text: #f8f7f4;
+  --btn-primary-bg: #1c1c1e;
+  --btn-primary-hover: #2d2d30;
+  --btn-primary-text: #f1efe9;
 
-  --backdrop: rgba(20, 20, 20, 0.48);
-  --shadow-float: 0 12px 32px rgba(20, 20, 20, 0.12);
+  --backdrop: rgba(20, 20, 20, 0.50);
+  --shadow-float: 0 12px 32px rgba(20, 20, 20, 0.14);
 }
 
 /* --------------------------------------------------------------------------
